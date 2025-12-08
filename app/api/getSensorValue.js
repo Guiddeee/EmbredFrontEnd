@@ -1,6 +1,6 @@
 
 export default async function getSensorValue(){
-    const response = await fetch('http://10.27.90.208/api/sensor', { 
+    const response = await fetch('/api/proxy/sensor/sensor', { 
         method: 'GET',
     });
     const textResult = await response.text();
